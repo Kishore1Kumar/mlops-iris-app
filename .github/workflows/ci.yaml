@@ -26,6 +26,8 @@ jobs:
         run: python src/train.py
 
       - name: Run tests
+        env:
+          PYTHONPATH: ${{ github.workspace }}
         run: pytest
 
       - name: Build Docker image
