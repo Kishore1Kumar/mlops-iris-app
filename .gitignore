@@ -1,0 +1,96 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+.venv/
+env/
+ENV/
+
+# Distribution / Packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# VS Code
+.vscode/
+
+# Visual Studio
+.vs/
+
+# JetBrains
+.idea/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# MLflow
+mlruns/
+mlartifacts/
+
+# Model Files
+models/
+*.pkl
+*.joblib
+
+# Logs
+*.log
+logs/
+
+# Environment Variables
+.env
+.env.*
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Docker
+docker-compose.override.yml
+
+# Terraform (future use)
+.terraform/
+*.tfstate
+*.tfstate.*
+
+# Azure
+.azure/
+
+# AWS
+.aws/
+
+# Kubernetes
+*.kubeconfig
+
+# Temporary Files
+tmp/
+temp/
+*.tmp
+
+# Test Results
+test-results/
+coverage.xml
+
+# Python Packaging
+pip-wheel-metadata/
+
+# MyPy
+.mypy_cache/
+
+# Ruff
+.ruff_cache/
+
+# PyCharm
+.idea/
+
+# Local Secrets
+secrets/
+*.secret
